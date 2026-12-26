@@ -1,54 +1,127 @@
-# 网页视频满速下载器 / Web Video Downloader
+<div align="center">
 
-Windows 免安装的网页视频下载工具：双击、粘贴链接、下载。不用敲命令，不用装 Python。
+<img src="assets/banner.png" alt="网页视频满速下载器 Web Video Downloader" width="100%">
 
-A portable Windows web-video downloader: double-click, paste a link, download. No command line, no Python required.
+# 网页视频满速下载器
+
+### Web Video Downloader
+
+**双击 · 粘贴链接 · 满速下载** —— 不用敲命令，不用装 Python
+
+**Double-click · Paste a link · Download at full speed** — no command line, no Python required
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Platform: Windows](https://img.shields.io/badge/Platform-Windows-blue.svg)](#使用--usage)
+[![Powered by yt-dlp](https://img.shields.io/badge/Powered%20by-yt--dlp-red.svg)](https://github.com/yt-dlp/yt-dlp)
+[![aria2 16 threads](https://img.shields.io/badge/aria2-16%20threads-green.svg)](https://github.com/aria2/aria2)
+[![FFmpeg](https://img.shields.io/badge/FFmpeg-merge-purple.svg)](https://ffmpeg.org/)
+
+</div>
 
 > 本项目是基于开源工具 [yt-dlp](https://github.com/yt-dlp/yt-dlp)、[aria2](https://github.com/aria2/aria2) 与 [FFmpeg](https://ffmpeg.org/) 的二次开发封装脚本，与上述项目作者无隶属或背书关系。版权与第三方声明见 [NOTICE.md](NOTICE.md)。
 >
 > This is an independent wrapper around the open-source tools yt-dlp, aria2 and FFmpeg. It is not affiliated with or endorsed by their authors. See [NOTICE.md](NOTICE.md).
 
-## 功能 / Features
+---
 
-- **0 号**：设置固定保存目录（选一次，以后都存那里）
-- **1 号**：粘贴单个视频链接，最高画质、16 线程下载
-- **2 号**：下载整个播放列表/合集，可选第几到第几条，已下过的自动跳过
-- **3 号**：只下载音频，转 MP3
-- **4 号**：一键更新 yt-dlp
-- **5 号**：下载当前页面全部视频——粘贴列表页/作者主页链接，扫出页面上所有视频逐个下载，可连下多页
-- **6 号**：下完自动关机——监控下载进程，全部下完后自动关机
-- 工具本身不限速；实际速度取决于你的宽带、对方服务器与代理节点
+## ✨ 功能 / Features
 
-- **No. 0**: Set a fixed save folder (choose once, everything goes there)
-- **No. 1**: Paste a single video link; best quality, 16-thread download
-- **No. 2**: Download a whole playlist/collection, with an optional item range; already-downloaded items are skipped
-- **No. 3**: Audio only, converted to MP3
-- **No. 4**: One-click yt-dlp update
-- **No. 5**: Download every video on the current page — paste a listing/author page link and it scans the page for all videos and downloads them one by one, across multiple pages if you want
-- **No. 6**: Auto-shutdown when done — watches the download process and shuts the PC down after everything finishes
-- The tool itself imposes no speed limit; actual speed depends on your bandwidth, the server, and your proxy node
+| 编号 | 功能 | 说明 |
+| :---: | --- | --- |
+| 0 | 📁 固定保存目录 | 选一次文件夹，以后所有下载都存那里 |
+| 1 | 🎬 单个视频下载 | 粘贴链接，最高画质、16 线程 |
+| 2 | 📚 播放列表/合集 | 可选第几到第几条，已下过的自动跳过 |
+| 3 | 🎵 只下音频 | 自动转 MP3 |
+| 4 | 🔄 一键更新 | 更新 yt-dlp 到最新版 |
+| 5 | 🌐 整页批量下载 | 粘贴列表页/作者主页，扫出页面上所有视频逐个下载，可连下多页 |
+| 6 | 🌙 下完自动关机 | 监控下载进程，全部下完后自动关机 |
 
-## 使用 / Usage
+| No. | Feature | Description |
+| :---: | --- | --- |
+| 0 | 📁 Fixed save folder | Choose once; everything is saved there |
+| 1 | 🎬 Single video | Paste a link; best quality, 16 threads |
+| 2 | 📚 Playlist / collection | Optional item range; already-downloaded items are skipped |
+| 3 | 🎵 Audio only | Converted to MP3 automatically |
+| 4 | 🔄 One-click update | Updates yt-dlp to the latest version |
+| 5 | 🌐 Whole-page batch | Paste a listing/author page; scans and downloads every video on it, across multiple pages |
+| 6 | 🌙 Auto-shutdown | Watches the download and shuts the PC down when done |
 
-1. 下载本仓库（Code → Download ZIP），解压到任意文件夹
-2. 先双击 `0-设置下载保存目录.bat` 选好保存位置（可选，不选则存在包内「下载好的视频」）
-3. 双击 `1-粘贴链接下载视频.bat`，首次运行自动从官方地址下载 yt-dlp、aria2、FFmpeg（约 150MB，只下一次）
-4. 粘贴视频链接按回车即可
+> 工具本身不限速；实际速度取决于你的宽带、对方服务器与代理节点。
+>
+> The tool itself imposes no speed limit; actual speed depends on your bandwidth, the server, and your proxy node.
+
+---
+
+## 🚀 使用 / Usage
+
+```text
+1. 下载本仓库 ZIP 并解压
+2. 双击 0 号设置保存目录（可选）
+3. 双击 1 号，首次运行自动下载 yt-dlp + aria2 + FFmpeg（约 150MB，只下一次）
+4. 粘贴视频链接，按回车
+```
+
+```text
+1. Download this repository as ZIP and extract it
+2. Double-click No. 0 to set the save folder (optional)
+3. Double-click No. 1; first run fetches yt-dlp + aria2 + FFmpeg (~150 MB, one time)
+4. Paste a video link and press Enter
+```
 
 下载慢也可以自己手动下载三件套放进 `tools` 文件夹：`yt-dlp.exe`、`aria2c.exe`、`ffmpeg.exe`、`ffprobe.exe`，官方链接见 [NOTICE.md](NOTICE.md)。
 
+If that download is slow, fetch the tools manually into the `tools` folder: `yt-dlp.exe`, `aria2c.exe`, `ffmpeg.exe`, `ffprobe.exe`. Official links are in [NOTICE.md](NOTICE.md).
+
 国外网站需要先开代理/VPN 全局模式；国内网站直连即可。
 
-1. Download this repository (Code → Download ZIP) and extract it anywhere
-2. Double-click `0-设置下载保存目录.bat` to choose where files are saved (optional; defaults to the bundled "下载好的视频" folder)
-3. Double-click `1-粘贴链接下载视频.bat`; on first run it downloads yt-dlp, aria2 and FFmpeg from their official sources (about 150 MB, one time only)
-4. Paste a video link and press Enter
+Sites blocked in your region need a proxy/VPN in global (TUN) mode first; domestic sites work directly.
 
-If that download is slow, you can also fetch the tools manually into the `tools` folder: `yt-dlp.exe`, `aria2c.exe`, `ffmpeg.exe`, `ffprobe.exe`. Official links are in [NOTICE.md](NOTICE.md).
+---
 
-Sites that are blocked in your region need a proxy/VPN in global (TUN) mode first; domestic sites work directly.
+## ⚙️ 工作原理 / How it works
 
-## 说明 / Notes
+```mermaid
+flowchart LR
+    A["粘贴链接<br>Paste a link"] --> B["yt-dlp 解析视频流<br>Extract stream"]
+    B --> C["aria2 16 线程下载<br>16-thread download"]
+    C --> D["FFmpeg 合并音视频<br>Merge audio + video"]
+    D --> E["保存到指定文件夹<br>Saved to your folder"]
+```
+
+---
+
+## ❓ 常见问题 / FAQ
+
+<details>
+<summary><b>下载速度慢怎么办？/ Why is it slow?</b></summary>
+
+工具本身不限速。速度上限 = 宽带、对方服务器、代理节点三者中最低的那个。国外网站走代理时，换离得近的节点（香港/日本/新加坡）通常最快。
+
+The tool has no speed cap. Your ceiling is the lowest of your bandwidth, the server, and your proxy node. For foreign sites, a nearby proxy node is usually fastest.
+
+</details>
+
+<details>
+<summary><b>需要开 VPN 吗？/ Do I need a VPN?</b></summary>
+
+国内网站直连即可；国外网站需要代理/VPN 全局模式，只开浏览器插件不够。
+
+Domestic sites work directly. Blocked foreign sites need a proxy/VPN in global (TUN) mode; a browser-only extension is not enough.
+
+</details>
+
+<details>
+<summary><b>列表页链接能直接下吗？/ Can it download a listing page?</b></summary>
+
+用 5 号。它会扫出页面上所有视频链接逐个下载，还可以连下多页，已下过的自动跳过。
+
+Use No. 5. It scans the page for every video link, downloads them one by one across multiple pages, and skips ones you already have.
+
+</details>
+
+---
+
+## 📄 说明 / Notes
 
 - 本仓库只包含作者编写的脚本（MIT 许可证，见 [LICENSE](LICENSE)），不包含、不重新分发任何第三方二进制文件
 - 第三方工具的版权归其作者所有，许可证见 [NOTICE.md](NOTICE.md)
@@ -58,8 +131,18 @@ Sites that are blocked in your region need a proxy/VPN in global (TUN) mode firs
 - Copyright of the third-party tools belongs to their respective authors; see [NOTICE.md](NOTICE.md) for their licenses
 - Only download content you have the right to save, and follow the target site's terms of service and your local laws; you are responsible for how you use this tool
 
-## 许可证 / License
+---
+
+## ⚖️ 许可证 / License
 
 本仓库脚本：MIT © 2026 weasd12184。第三方工具保留其各自许可证，见 [NOTICE.md](NOTICE.md)。
 
 Scripts in this repository: MIT © 2026 weasd12184. Third-party tools retain their own licenses — see [NOTICE.md](NOTICE.md).
+
+<div align="center">
+
+**如果这个工具帮到了你，欢迎点个 ⭐ Star**
+
+**If this tool helped you, a ⭐ Star is appreciated**
+
+</div>
