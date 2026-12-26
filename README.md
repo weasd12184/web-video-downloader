@@ -78,6 +78,30 @@ Sites blocked in your region need a proxy/VPN in global (TUN) mode first; domest
 
 ---
 
+---
+
+## 🌐 支持平台 / Supported Platforms
+
+底层 yt-dlp 支持 **1,700+ 个站点**，常用的都在：
+
+| 分类 | 平台 |
+| --- | --- |
+| 🇨🇳 国内 | B站（视频/番剧/收藏夹/UP主主页）、抖音、西瓜视频、爱奇艺、优酷、微博、小红书、知乎、今日头条、AcFun、斗鱼、虎牙、梨视频、搜狐视频、网易云音乐 |
+| 🌍 国外 | YouTube、TikTok、X/Twitter、Instagram、Facebook、Reddit、Pinterest、Vimeo、Dailymotion、Twitch、SoundCloud、TED、BBC、CNN、Niconico |
+| ➕ 更多 | 完整清单见 yt-dlp 官方 [supported sites](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md)；不在清单里的网站也可能通过通用提取器 + 5 号整页批量模式下载 |
+
+Powered by yt-dlp with support for **1,700+ sites**, including:
+
+| Category | Platforms |
+| --- | --- |
+| 🇨🇳 China | Bilibili, Douyin, Xigua, iQiyi, Youku, Weibo, Xiaohongshu, Zhihu, Toutiao, AcFun, Douyu, Huya, Pear Video, Sohu, NetEase Cloud Music |
+| 🌍 Global | YouTube, TikTok, X/Twitter, Instagram, Facebook, Reddit, Pinterest, Vimeo, Dailymotion, Twitch, SoundCloud, TED, BBC, CNN, Niconico |
+| ➕ More | Full list: yt-dlp [supported sites](https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md). Unlisted sites may still work via the generic extractor plus No. 5 whole-page mode |
+
+> 站点改版可能让个别平台暂时失效，运行 4 号更新 yt-dlp 通常可修复。需要登录/VIP 的内容需账号本身有权限，本工具不绕过付费墙与 DRM。
+>
+> Site changes can temporarily break individual platforms; run No. 4 to update yt-dlp. Login/VIP content requires an account that already has access — this tool does not bypass paywalls or DRM.
+
 ## ⚙️ 工作原理 / How it works
 
 ```mermaid
